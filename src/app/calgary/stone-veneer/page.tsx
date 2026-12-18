@@ -237,7 +237,7 @@ const stoneVeneerApplications = [
     text: "Stone veneer is frequently used to clad outdoor kitchen bases, [fire pit surrounds](/calgary/custom-fire-pits/) and the face of [block retaining walls](/calgary/retaining-wall-construction/), which is how a hardscape project ends up looking like one connected design rather than separate builds.",
   },
   {
-    title: "Can stone veneer go over existing brick or concrete?",
+    title: "Stone veneer over existing brick or concrete",
     text: "In many cases yes, provided the substrate is sound and properly prepared. We assess the existing surface first, because veneer applied over a wall that is already failing will fail with it.",
   },
 ];

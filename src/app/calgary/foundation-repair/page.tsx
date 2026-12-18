@@ -26,7 +26,7 @@ const foundationSections: ContentSection[] = [
   {
     heading: "Foundation Crack Repair: Which Cracks Matter",
     blocks: [
-      { type: "p", text: "Most poured concrete foundations crack as they cure. Thin, vertical hairline cracks that stay dry and don't grow are usually shrinkage cracks, and sealing them is mainly about keeping water out." },
+      { type: "p", text: "Most poured concrete foundations crack as they cure. Thin, vertical hairline cracks that stay dry and don't grow are usually shrinkage cracks, and sealing them is mainly about keeping water out. Our guide to [foundation cracks in Calgary](/blogs/foundation-cracks-calgary/) shows which are normal and which need repair." },
       { type: "list", items: [
         "**Horizontal cracks** or a wall bowing inward usually mean soil pressure pushing on the wall.",
         "**Stair-step cracks** in block foundations, or cracks that are wider at one end, point to settlement.",

@@ -63,7 +63,7 @@ const fireplaceSections: ContentSection[] = [
         "**Corner fireplace:** angled into the corner of a patio, which saves space and faces the seating.",
         "**Fireplace with an outdoor kitchen:** cooking and fire in one design, sometimes with a [pizza oven](/calgary/custom-pizza-oven/) built into the same masonry. See [outdoor kitchens](/outdoor-kitchen-contractor/).",
       ] },
-      { type: "p", text: "Outdoor fireplaces in Calgary need a solid footing or properly built base, a firebrick firebox and a crown and cap that keep water out. That's what keeps them from cracking after a few winters." },
+      { type: "p", text: "Outdoor fireplaces in Calgary need a solid footing or properly built base, a firebrick firebox and a crown and cap that keep water out. That's what keeps them from cracking after a few winters. Still deciding? Compare an [outdoor fireplace vs a fire pit](/blogs/outdoor-fireplace-vs-fire-pit-calgary/)." },
     ],
   },
 ];
@@ -231,7 +231,7 @@ export default function Page() {
       <ServiceDetailsContent
         mainImage="/images/services/service/fireplace_installation/1.webp"
         mainImageFocus="85%"
-        title="Outdoor Fireplace Builders in Calgary: Design & Installation"
+        title="Fireplace Installation & Repair in Calgary: Indoor & Outdoor"
         description="DMG Masonry designs and builds fireplaces for homes and commercial properties in Calgary, indoors and out. A fireplace adds warmth and gives people somewhere to gather."
         paragraphs={[
           "An outdoor fireplace lets you use your [patio](/patio-stone-installation/) or backyard through more of the year. Indoors, a fireplace becomes a feature of the room. We build gas, electric and wood-burning fireplaces, with finishes chosen to suit traditional and contemporary interiors.",

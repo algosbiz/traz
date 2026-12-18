@@ -182,7 +182,7 @@ const firePitSections: ContentSection[] = [
         "**Sunken fire pit area:** the seating area dropped a step or two below the patio, which also cuts the wind.",
         "**Fire pit next to an outdoor kitchen:** cook and gather in one space, finished in the same stone.",
       ] },
-      { type: "p", text: "Weighing a fire pit against a fireplace? An [outdoor fireplace](/calgary/fireplace-installation/) handles wind and smoke better and suits covered patios; a fire pit is more social and lets people sit all the way round." },
+      { type: "p", text: "Weighing a fire pit against a fireplace? An [outdoor fireplace](/calgary/fireplace-installation/) handles wind and smoke better and suits covered patios; a fire pit is more social and lets people sit all the way round. Our [outdoor fireplace vs fire pit](/blogs/outdoor-fireplace-vs-fire-pit-calgary/) guide compares them in detail." },
     ],
   },
 ];

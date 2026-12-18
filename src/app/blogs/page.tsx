@@ -37,7 +37,6 @@ export default async function BlogsPage({ searchParams }: BlogsPageProps) {
         title="Blogs"
         homeText="Home"
         homeUrl="/"
-        titleAsHeading
       />
 
       <BlogsCollection

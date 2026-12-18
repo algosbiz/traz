@@ -80,7 +80,7 @@ const brickRepairFaqs = [
     uuid: "faq-brick-repair-2",
     question: "What's the difference between tuckpointing and repointing?",
     answers: [
-      "In everyday use, both mean removing failed mortar and replacing it with fresh mortar. Strictly, tuckpointing also adds a fine line along the joint for a crisp finish. Most brick repair is repointing, with the new mortar matched to the colour and joint style of the existing wall.",
+      "In everyday use, both mean removing failed mortar and replacing it with fresh mortar. Strictly, tuckpointing also adds a fine line along the joint for a crisp finish. Most brick repair is repointing, with the new mortar matched to the colour and joint style of the existing wall. More in our guide to [tuckpointing and repointing](/blogs/tuckpointing-repointing-calgary/).",
     ],
   },
   {
