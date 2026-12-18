@@ -73,7 +73,15 @@ test("parseStoredBlogDraft ignores stale edits from an older server version", ()
 
 test("blog sanitization keeps supported heading formatting", () => {
   assert.equal(
+    sanitizeContentHtml("<h2>Section</h2><h3>Sub-section</h3><h4>Small heading</h4>"),
+    "<h2>Section</h2><h3>Sub-section</h3><h4>Small heading</h4>",
+  );
+});
+
+test("blog sanitization turns an h1 in the post body into an h2", () => {
+  // The post title is the page's only h1.
+  assert.equal(
     sanitizeContentHtml("<h1>Main heading</h1><h4>Small heading</h4>"),
-    "<h1>Main heading</h1><h4>Small heading</h4>",
+    "<h2>Main heading</h2><h4>Small heading</h4>",
   );
 });
