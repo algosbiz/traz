@@ -3,7 +3,7 @@
   margin-bottom: 44px;
 }
 
-.intro h2 {
+.intro h1 {
   margin: 8px 0 16px;
 }
 
@@ -93,17 +93,17 @@
   transform: translateY(-50%);
 }
 
-.content h3 {
+.content h2 {
   margin-bottom: 14px;
   font-size: 25px;
   line-height: 1.35;
 }
 
-.content h3 a {
+.content h2 a {
   color: var(--headingColor);
 }
 
-.content h3 a:hover {
+.content h2 a:hover {
   color: var(--primaryColor);
 }
 
@@ -204,7 +204,7 @@
     padding: 22px;
   }
 
-  .content h3 {
+  .content h2 {
     font-size: 21px;
   }
 

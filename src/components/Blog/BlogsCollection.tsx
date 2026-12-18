@@ -35,7 +35,7 @@ export default function BlogsCollection({
       <div className="container">
         <div className={styles.intro}>
           <span className={styles.eyebrow}>MASONRY INSIGHTS</span>
-          <h2>Practical Advice and Inspiration for Your Property</h2>
+          <h1 className="h2">Masonry Guides for Calgary Homeowners</h1>
           <p>
             Explore helpful guides from DMG Masonry covering maintenance,
             materials, repairs, and ideas for lasting indoor and outdoor masonry.
@@ -67,9 +67,9 @@ export default function BlogsCollection({
                       <span className={styles.category}>{post.category}</span>
                       <time dateTime={displayDate}>{formatBlogDate(displayDate)}</time>
                     </div>
-                    <h3>
+                    <h2>
                       <Link href={`/blogs/${post.slug}/`}>{post.title}</Link>
-                    </h3>
+                    </h2>
                     <p>{post.excerpt}</p>
                     <Link className={styles.readMore} href={`/blogs/${post.slug}/`}>
                       Read Article <i className="ri-arrow-right-line" aria-hidden="true" />

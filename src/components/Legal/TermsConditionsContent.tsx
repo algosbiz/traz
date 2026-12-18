@@ -15,7 +15,7 @@ export default function TermsConditionsContent() {
 
           <p>If you do not agree with these terms, please discontinue use of the website.</p>
 
-          <h4>Website Use</h4>
+          <h2 className="h4">Website Use</h2>
           <p>
             This website is intended to provide general information about our
             masonry services, project capabilities, and company information
@@ -25,7 +25,7 @@ export default function TermsConditionsContent() {
             functionality, security, or content, is strictly prohibited.
           </p>
 
-          <h4>Service Information</h4>
+          <h2 className="h4">Service Information</h2>
           <p>
             <strong>DMG Masonry</strong> works to provide accurate and
             up-to-date information regarding our masonry services, project
@@ -43,7 +43,7 @@ export default function TermsConditionsContent() {
             guarantee project acceptance or scheduling availability.
           </p>
 
-          <h4>Estimates &amp; Project Communication</h4>
+          <h2 className="h4">Estimates &amp; Project Communication</h2>
           <p>
             Project estimates, timelines, and recommendations provided through
             consultations or communication with our team are based on the
@@ -58,7 +58,7 @@ export default function TermsConditionsContent() {
             efficient scheduling and long-term project quality.
           </p>
 
-          <h4>Limitation Of Liability</h4>
+          <h2 className="h4">Limitation Of Liability</h2>
           <p>
             While we work to maintain accurate website information and
             reliable website functionality, <strong>DMG Masonry</strong> does
@@ -72,7 +72,7 @@ export default function TermsConditionsContent() {
             temporary website unavailability.
           </p>
 
-          <h4>User Responsibilities</h4>
+          <h2 className="h4">User Responsibilities</h2>
           <p>Users of this website agree not to:</p>
           <ul>
             <li>Use the website for unlawful purposes</li>
@@ -86,14 +86,14 @@ export default function TermsConditionsContent() {
             through the website is accurate and appropriate.
           </p>
 
-          <h4>Privacy</h4>
+          <h2 className="h4">Privacy</h2>
           <p>
             Use of this website is also subject to our Privacy Policy, which
             explains how personal information may be collected, used, and
             protected through our website and business operations.
           </p>
 
-          <h4>Changes To These Terms</h4>
+          <h2 className="h4">Changes To These Terms</h2>
           <p>
             <strong>DMG Masonry</strong> may update these Terms &amp;
             Conditions periodically to reflect changes in business operations,
@@ -102,7 +102,7 @@ export default function TermsConditionsContent() {
             date.
           </p>
 
-          <h4>Contact DMG Masonry</h4>
+          <h2 className="h4">Contact DMG Masonry</h2>
           <p>
             If you have questions regarding these Terms &amp; Conditions,
             please contact our team directly.

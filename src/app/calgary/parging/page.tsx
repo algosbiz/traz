@@ -30,7 +30,7 @@ const pargingSections: ContentSection[] = [
     heading: "Why Parging Fails on Calgary Foundations",
     blocks: [
       { type: "p", text: "Parging sits right where the house meets the ground, so it stays wet longer than any other part of the wall. Snow piled against the house, downspouts that empty at the foundation, sprinklers and soil that slopes toward the wall keep it damp. Calgary's many freeze-thaw cycles each winter then work that water into small cracks and push the parging away from the wall." },
-      { type: "p", text: "The other common cause is a poor bond. Parging applied over dirty, painted or crumbling concrete, or without a bonding agent, often comes loose within a few years. That's why a lasting repair starts by removing everything that isn't firmly attached." },
+      { type: "p", text: "The other common cause is a poor bond. Parging applied over dirty, painted or crumbling concrete, or without a bonding agent, often comes loose within a few years. That's why a lasting repair starts by removing everything that isn't firmly attached. Our guide [What Is Parging?](/blogs/parging-repair-calgary/) covers the causes in more detail." },
     ],
   },
   {

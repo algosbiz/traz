@@ -15,7 +15,7 @@ export default function PrivacyPolicyContent() {
 
           <p>By using our website, you agree to the practices described in this policy.</p>
 
-          <h4>The Information We Collect</h4>
+          <h2 className="h4">The Information We Collect</h2>
           <p>
             We may collect personal information submitted through our website,
             contact forms, or direct communication with our team.
@@ -35,7 +35,7 @@ export default function PrivacyPolicyContent() {
             communication, project coordination, and masonry service support.
           </p>
 
-          <h4>How We Collect Information</h4>
+          <h2 className="h4">How We Collect Information</h2>
           <p>Personal information may be collected when you:</p>
           <ul>
             <li>Submit a contact or estimate request form</li>
@@ -50,7 +50,7 @@ export default function PrivacyPolicyContent() {
             website performance and user experience.
           </p>
 
-          <h4>How We Use Your Information</h4>
+          <h2 className="h4">How We Use Your Information</h2>
           <p>
             The information collected helps us provide reliable service,
             respond to inquiries, and maintain clear communication throughout
@@ -67,7 +67,7 @@ export default function PrivacyPolicyContent() {
           </ul>
           <p>We do not sell or rent personal information to third parties.</p>
 
-          <h4>When Information May Be Shared</h4>
+          <h2 className="h4">When Information May Be Shared</h2>
           <p>
             <strong>DMG Masonry</strong> only shares personal information when
             necessary to operate our business, comply with legal obligations,
@@ -82,7 +82,7 @@ export default function PrivacyPolicyContent() {
             and business operations.
           </p>
 
-          <h4>Protecting Your Information</h4>
+          <h2 className="h4">Protecting Your Information</h2>
           <p>
             We take reasonable measures to protect personal information from
             unauthorized access, misuse, disclosure, or loss. Personal
@@ -101,7 +101,7 @@ export default function PrivacyPolicyContent() {
             submitted through our website.
           </p>
 
-          <h4>Accessing Or Updating Your Information</h4>
+          <h2 className="h4">Accessing Or Updating Your Information</h2>
           <p>
             You may request access to the personal information we hold about
             you or request corrections to inaccurate information. To make a
@@ -109,7 +109,7 @@ export default function PrivacyPolicyContent() {
             directly using the contact information provided below.
           </p>
 
-          <h4>Cookies &amp; Website Analytics</h4>
+          <h2 className="h4">Cookies &amp; Website Analytics</h2>
           <p>
             Our website may use cookies and analytics tools to better
             understand website traffic, visitor activity, and overall website
@@ -120,7 +120,7 @@ export default function PrivacyPolicyContent() {
             if cookies are disabled.
           </p>
 
-          <h4>How Long Information is Retained</h4>
+          <h2 className="h4">How Long Information is Retained</h2>
           <p>
             We retain personal information only for as long as necessary to
             support business operations, project communication, legal
@@ -129,7 +129,7 @@ export default function PrivacyPolicyContent() {
             or protect it.
           </p>
 
-          <h4>Updates To This Privacy Policy</h4>
+          <h2 className="h4">Updates To This Privacy Policy</h2>
           <p>
             This Privacy Policy may be updated periodically to reflect changes
             in business operations, website functionality, legal requirements,
@@ -137,7 +137,7 @@ export default function PrivacyPolicyContent() {
             remain available on this page with the revised effective date.
           </p>
 
-          <h4>Contact DMG Masonry</h4>
+          <h2 className="h4">Contact DMG Masonry</h2>
           <p>
             If you have questions about this Privacy Policy or how your
             information is handled, please contact{" "}
