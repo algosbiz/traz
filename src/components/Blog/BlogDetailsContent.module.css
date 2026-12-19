@@ -44,6 +44,28 @@
   margin: 28px 0;
 }
 
+.richContent table {
+  width: 100%;
+  margin: 24px 0 28px;
+  font-size: 16px;
+  line-height: 1.5;
+  border-collapse: collapse;
+}
+
+.richContent th,
+.richContent td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--borderColor);
+}
+
+.richContent th {
+  color: var(--headingColor);
+  font-weight: 600;
+  background: var(--cardBg);
+}
+
 .article :global(.list) {
   margin-bottom: 32px;
 }
@@ -229,6 +251,23 @@
     padding: 0;
     font-size: 12px;
     letter-spacing: 0.8px;
+  }
+
+  /* Cells keep a readable width; a table too wide for the phone scrolls sideways. */
+  .richContent table {
+    display: block;
+    overflow-x: auto;
+    font-size: 15px;
+  }
+
+  .richContent th,
+  .richContent td {
+    min-width: 116px;
+    padding: 10px 12px;
+  }
+
+  .richContent tr > :first-child {
+    min-width: 96px;
   }
 
   .sidebar {
