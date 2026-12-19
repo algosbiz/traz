@@ -160,7 +160,7 @@ const retainingWallSections: ContentSection[] = [
   {
     heading: "Terracing a Sloped Calgary Yard",
     blocks: [
-      { type: "p", text: "Many Calgary lots slope toward the house, away from it, or down to a back lane. Terracing turns that slope into level, usable areas: a lawn on one level, a patio on another, garden beds in between." },
+      { type: "p", text: "Many Calgary lots slope toward the house, away from it, or down to a back lane. Terracing turns that slope into level, usable areas: a lawn on one level, a patio on another, garden beds in between. For layouts and materials, see our [retaining wall ideas for sloped Calgary yards](/blogs/retaining-wall-ideas-calgary/)." },
       { type: "list", items: [
         "**Plan the levels around how you'll use them**: a patio near the back door, play space or lawn further out.",
         "**Build steps into the walls** so the levels connect without a separate staircase.",

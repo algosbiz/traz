@@ -26,14 +26,14 @@ const chimneyRepairFaqs = [
     uuid: "faq-chimney-2",
     question: "Should I repair or rebuild my chimney?",
     answers: [
-      "Repair it if the damage is limited to the crown, the cap, some mortar joints or a few bricks. Consider rebuilding if the chimney leans, has pulled away from the house, has spalled or loose brick on several sides, or keeps failing after earlier repairs. Often only the top section above the roofline needs rebuilding, not the whole chimney.",
+      "Repair it if the damage is limited to the crown, the cap, some mortar joints or a few bricks. Consider rebuilding if the chimney leans, has pulled away from the house, has spalled or loose brick on several sides, or keeps failing after earlier repairs. Often only the top section above the roofline needs rebuilding, not the whole chimney. See our guide: [chimney rebuild or repair?](/blogs/chimney-rebuild-or-repair-calgary/)",
     ],
   },
   {
     uuid: "faq-chimney-3",
     question: "What's the difference between a chimney crown and a chimney cap?",
     answers: [
-      "The crown is the concrete slab that covers the top of the chimney around the flue and sheds water off the masonry. The cap is the metal cover that sits over the flue opening to keep out rain, snow, animals and debris; some caps include a spark arrestor screen. A chimney needs both, and a cracked crown is one of the most common causes of chimney leaks.",
+      "The crown is the concrete slab that covers the top of the chimney around the flue and sheds water off the masonry. The cap is the metal cover that sits over the flue opening to keep out rain, snow, animals and debris; some caps include a spark arrestor screen. A chimney needs both, and a cracked crown is one of the most common causes of chimney leaks. More in [chimney crown vs chimney cap](/blogs/chimney-crown-vs-chimney-cap-calgary/).",
     ],
   },
   {
