@@ -102,14 +102,35 @@ const allowedTags = [
   "a",
   "img",
   "hr",
+  "table",
+  "thead",
+  "tbody",
+  "tr",
+  "th",
+  "td",
 ];
 
+// The editor wraps the text of every table cell in a paragraph. Unwrap cells
+// that hold just one, so a table keeps the same markup after it is saved.
+const SINGLE_PARAGRAPH_CELL =
+  /(<(th|td)\b[^>]*>)\s*<p>((?:(?!<\/?p\b)[\s\S])*)<\/p>\s*(<\/\2>)/g;
+
+// The editor writes colspan="1" and rowspan="1" on every cell; keep real spans.
+function tableCell(tagName: string, attribs: sanitizeHtml.Attributes) {
+  const spans = Object.entries(attribs).filter(
+    ([name, value]) => (name === "colspan" || name === "rowspan") && value !== "1",
+  );
+  return { tagName, attribs: Object.fromEntries(spans) };
+}
+
 export function sanitizeContentHtml(content: string) {
-  return sanitizeHtml(content, {
+  const html = sanitizeHtml(content, {
     allowedTags,
     allowedAttributes: {
       a: ["href", "target", "rel"],
       img: ["src", "alt", "title"],
+      th: ["colspan", "rowspan"],
+      td: ["colspan", "rowspan"],
     },
     allowedSchemes: ["http", "https"],
     allowedSchemesByTag: {
@@ -122,8 +143,12 @@ export function sanitizeContentHtml(content: string) {
       // The post title is already the page's h1, so a heading typed as h1 in
       // the editor would give the article two of them. Demote it to h2.
       h1: sanitizeHtml.simpleTransform("h2", {}),
+      th: tableCell,
+      td: tableCell,
     },
   });
+
+  return html.replace(SINGLE_PARAGRAPH_CELL, "$1$3$4");
 }
 
 export function slugify(value: string) {

@@ -85,3 +85,22 @@ test("blog sanitization turns an h1 in the post body into an h2", () => {
     "<h2>Main heading</h2><h4>Small heading</h4>",
   );
 });
+
+test("blog sanitization keeps tables and tidies the editor's cell markup", () => {
+  assert.equal(
+    sanitizeContentHtml(
+      '<table style="min-width: 50px;"><colgroup><col style="min-width: 25px;"><col></colgroup><tbody>' +
+        '<tr><th colspan="1" rowspan="1"><p>Crack</p></th><th colspan="1" rowspan="1"><p>What to do</p></th></tr>' +
+        '<tr><td colspan="2" rowspan="1"><p><strong>Hairline</strong></p></td></tr>' +
+        "</tbody></table>",
+    ),
+    "<table><tbody><tr><th>Crack</th><th>What to do</th></tr>" +
+      '<tr><td colspan="2"><strong>Hairline</strong></td></tr></tbody></table>',
+  );
+});
+
+test("blog sanitization keeps separate paragraphs inside a table cell", () => {
+  const html = "<table><tbody><tr><td><p>One</p><p>Two</p></td></tr></tbody></table>";
+
+  assert.equal(sanitizeContentHtml(html), html);
+});

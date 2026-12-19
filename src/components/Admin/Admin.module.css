@@ -411,6 +411,31 @@
   margin: 18px 0;
 }
 
+.editorContent :global(.tiptap table) {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+}
+
+.editorContent :global(.tiptap th),
+.editorContent :global(.tiptap td) {
+  padding: 8px 12px;
+  color: #292522;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #ddd5cd;
+}
+
+.editorContent :global(.tiptap th) {
+  font-weight: 600;
+  background: #f8f5f2;
+}
+
+.editorContent :global(.tiptap th p),
+.editorContent :global(.tiptap td p) {
+  margin: 0;
+}
+
 .editorContent :global(.tiptap blockquote) {
   margin: 20px 0;
   padding: 12px 18px;
