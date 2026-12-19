@@ -3,7 +3,6 @@ import Link from "next/link";
 
 import { blogImageAlt } from "@/lib/blogAssetAlts";
 import type { BlogSummary } from "@/lib/cmsBlogs";
-import { formatBlogDate, getBlogDisplayDate } from "@/lib/blogDate";
 import styles from "./BlogsCollection.module.css";
 
 interface BlogsCollectionProps {
@@ -44,8 +43,6 @@ export default function BlogsCollection({
 
         <div className="row g-4 justify-content-center">
           {posts.map((post, index) => {
-            const displayDate = getBlogDisplayDate(post);
-
             return (
               <div className="col-lg-6" key={post.id}>
                 <article className={styles.card}>
@@ -65,7 +62,6 @@ export default function BlogsCollection({
                   <div className={styles.content}>
                     <div className={styles.meta}>
                       <span className={styles.category}>{post.category}</span>
-                      <time dateTime={displayDate}>{formatBlogDate(displayDate)}</time>
                     </div>
                     <h2>
                       <Link href={`/blogs/${post.slug}/`}>{post.title}</Link>

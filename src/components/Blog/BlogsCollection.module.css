@@ -66,31 +66,13 @@
   margin-bottom: 12px;
 }
 
-.category,
-.meta time {
+.category {
   position: relative;
   color: var(--primaryColor);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 1px;
   text-transform: uppercase;
-}
-
-.meta time {
-  color: var(--mutedColor);
-  font-weight: 500;
-  letter-spacing: 0.5px;
-}
-
-.meta time::before {
-  position: absolute;
-  top: 50%;
-  left: -13px;
-  width: 5px;
-  height: 2px;
-  background: var(--mutedColor);
-  content: "";
-  transform: translateY(-50%);
 }
 
 .content h2 {

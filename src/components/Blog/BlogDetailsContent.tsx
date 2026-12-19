@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { applyBlogAssetAlts, blogImageAlt } from "@/lib/blogAssetAlts";
+import { applyPastedBulletLists } from "@/lib/blogPastedLists";
 import type { BlogSummary, CmsBlog } from "@/lib/cmsBlogs";
-import { formatBlogDate, getBlogDisplayDate } from "@/lib/blogDate";
 import styles from "./BlogDetailsContent.module.css";
 
 interface BlogDetailsContentProps {
@@ -22,7 +22,6 @@ export default function BlogDetailsContent({
     .filter((suggestedPost) => suggestedPost.slug !== post.slug)
     .slice(0, 3);
   const hasSuggestedPosts = suggestedPosts.length > 0;
-  const displayDate = getBlogDisplayDate(post);
 
   return (
     <div className={`blog-details-area pt-100 pb-100 ${styles.article}`}>
@@ -35,9 +34,6 @@ export default function BlogDetailsContent({
                 <h1>{post.title}</h1>
                 <ul className="meta">
                   <li>{post.category}</li>
-                  <li>
-                    <time dateTime={displayDate}>{formatBlogDate(displayDate)}</time>
-                  </li>
                   <li>DMG Masonry</li>
                 </ul>
               </header>
@@ -54,7 +50,7 @@ export default function BlogDetailsContent({
 
               <div
                 className={styles.richContent}
-                dangerouslySetInnerHTML={{ __html: applyBlogAssetAlts(post.contentHtml) }}
+                dangerouslySetInnerHTML={{ __html: applyBlogAssetAlts(applyPastedBulletLists(post.contentHtml)) }}
               />
 
               <div className="bd-previous-next-post">
