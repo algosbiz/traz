@@ -108,9 +108,9 @@ interface ServicePage {
 export const servicePages = {
   "/calgary/masonry-repair/": {
     breadcrumb: "Masonry Repair",
-    name: "Masonry Repair in Calgary",
+    name: "Masonry Repair and Restoration in Calgary",
     serviceType: "Masonry repair",
-    description: "Calgary masonry repair for cracked brick, crumbling mortar and damaged stone.",
+    description: "Masonry repair and restoration in Calgary: crumbling mortar, damaged stone, older brick buildings and commercial masonry.",
   },
   "/calgary/brick-repair/": {
     breadcrumb: "Brick Repair",

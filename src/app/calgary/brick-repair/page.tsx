@@ -158,7 +158,7 @@ const brickRepairProcessSteps = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Brick Repair Calgary – Brickwork & Mortar Repair – DMG",
+  title: "Brick Repair Calgary – Spalled Brick & Repointing – DMG",
   description:
     "Brick repair in Calgary for cracked, spalled and loose brick, with mortar matched for a clean finish. Request a quote or call 1-403-619-8727.",
   path: "/calgary/brick-repair/",

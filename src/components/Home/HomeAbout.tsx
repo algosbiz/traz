@@ -21,7 +21,7 @@ const highlights = [
 ];
 
 const introCopy =
-  "DMG Masonry is a Calgary masonry contractor backed by more than 35 years in the trade. We [repair and restore brick and stone](/calgary/masonry-repair/), and we build custom [fireplaces](/calgary/fireplace-installation/), fire pits, [pizza ovens](/calgary/custom-pizza-oven/) and [outdoor kitchens](/outdoor-kitchen-contractor/) for homes and commercial properties. Request a quote, or call 1-403-619-8727.";
+  "DMG Masonry is a Calgary masonry contractor backed by more than 35 years in the trade. We handle [masonry repair and restoration](/calgary/masonry-repair/) and [brick repair](/calgary/brick-repair/), and we build custom [fireplaces](/calgary/fireplace-installation/), fire pits, [pizza ovens](/calgary/custom-pizza-oven/) and [outdoor kitchens](/outdoor-kitchen-contractor/) for homes and commercial properties. Request a quote, or call 1-403-619-8727.";
 
 /** About block under the home hero. Carries the page's h1 (wording set by the
  *  client) because the hero tagline above is not a heading. */

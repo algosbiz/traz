@@ -212,9 +212,9 @@ const masonryDamageTypes = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Masonry Repair Calgary – Restoration & Mortar Repair – DMG",
+  title: "Masonry Repair & Restoration Calgary – Mortar & Stone – DMG",
   description:
-    "Calgary masonry repair for cracked brick, crumbling mortar and damaged stone. Request a quote or call 1-403-619-8727.",
+    "Masonry repair and restoration in Calgary: crumbling mortar, damaged stone, older brick buildings and commercial masonry. Request a quote or call 1-403-619-8727.",
   path: "/calgary/masonry-repair/",
   image: "/images/services/service/masonry_repair/1.webp",
 });
@@ -231,9 +231,9 @@ export default function Page() {
       <ServiceDetailsContent
         mainImage="/images/services/service/masonry_repair/1.webp"
         mainImageFocus="40%"
-        title="Masonry Repair in Calgary: Brick, Mortar & Stone Restoration"
-        description="DMG Masonry repairs brick, stone and mortar on homes and commercial buildings across Calgary and Alberta. If you have cracked mortar, flaking brick or a wall that looks like it's moving, we'll come out, find the cause and fix it properly. Request a quote, or call 1-403-619-8727."
-        paragraphsHeading="What Causes Brick to Crack, Crumble or Spall?"
+        title="Masonry Repair & Restoration in Calgary: Mortar, Stone & Older Buildings"
+        description="DMG Masonry handles masonry repair and restoration on homes and commercial buildings across Calgary and Alberta: worn mortar, damaged stone, older brick buildings and walls that look like they're moving. We'll come out, find the cause and fix it properly. For a few cracked or spalled bricks, see [brick repair](/calgary/brick-repair/). Request a quote, or call 1-403-619-8727."
+        paragraphsHeading="What Causes Masonry to Crack and Crumble?"
         paragraphs={[
           "Most masonry damage comes down to water. It gets into the brick and mortar, freezes overnight and expands, then thaws and does it all again. Calgary goes through that cycle many times every winter, so a small crack or a worn joint turns into a bigger problem faster than it would in a milder climate.",
           "Water isn't the only cause. Settlement under the wall, moisture trapped inside it and years of weather all play a part. That's why we look for the cause before we repair the damage. Patching a crack without fixing what opened it usually means doing the job twice."

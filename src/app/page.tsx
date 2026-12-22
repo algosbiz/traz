@@ -75,7 +75,7 @@ const homeSections: ContentSection[] = [
   {
     heading: "Every Masonry Service, One Calgary Contractor",
     blocks: [
-      { type: "h3", title: "Repair and restoration", text: "[Masonry repair](/calgary/masonry-repair/) and restoration, [brick repair](/calgary/brick-repair/) and repointing, [chimney repair](/calgary/chimney-repair/), [foundation crack repair](/calgary/foundation-repair/) and [foundation parging](/calgary/parging/)." },
+      { type: "h3", title: "Repair and restoration", text: "[Masonry repair and restoration](/calgary/masonry-repair/), [brick repair](/calgary/brick-repair/) and repointing, [chimney repair](/calgary/chimney-repair/), [foundation crack repair](/calgary/foundation-repair/) and [foundation parging](/calgary/parging/)." },
       { type: "h3", title: "Stone, fireplaces and fire features", text: "[Stone veneer](/calgary/stone-veneer/) for siding and feature walls, [fireplace installation and repair](/calgary/fireplace-installation/), [custom fire pits](/calgary/custom-fire-pits/) and wood-fired [pizza ovens](/calgary/custom-pizza-oven/)." },
       { type: "h3", title: "Outdoor living and hardscape", text: "[Hardscaping](/hardscape-contractor/), [patio stones and pavers](/patio-stone-installation/), [retaining walls](/calgary/retaining-wall-construction/) and [outdoor kitchens](/outdoor-kitchen-contractor/)." },
       { type: "p", text: "Because one crew handles brick, block and stone, a project that crosses trades, such as a retaining wall, patio and fire pit in matching stone, is planned and built as one job." },
