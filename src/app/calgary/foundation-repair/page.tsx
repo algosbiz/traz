@@ -50,7 +50,7 @@ const foundationSections: ContentSection[] = [
   {
     heading: "When Foundation Problems Show Up in the Brick",
     blocks: [
-      { type: "p", text: "Foundation movement often shows up first in the masonry above it: stair-step cracks in brick walls, gaps around window frames, or a brick chimney pulling away from the house. Repairing the brick without fixing what's moving underneath usually means the cracks come back. We check the foundation first, then repair the [brickwork](/calgary/brick-repair/) once the cause is dealt with." },
+      { type: "p", text: "Foundation movement often shows up first in the masonry above it: stair-step cracks in brick walls, gaps around window frames, or a brick chimney pulling away from the house. Repairing the brick without fixing what's moving underneath usually means the cracks come back. We check the foundation first, then do the [brick repair](/calgary/brick-repair/) once the cause is dealt with." },
       { type: "p", text: "Water is behind most foundation problems. Downspouts that empty against the wall, settled soil that slopes toward the house and failed [retaining walls](/calgary/retaining-wall-construction/) that send water back toward the building are all worth fixing at the same time as the foundation." },
     ],
   },

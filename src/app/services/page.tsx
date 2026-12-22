@@ -26,7 +26,7 @@ const servicesGuide: ContentSection[] = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Masonry Services Calgary – Repair, Chimney & Outdoor – DMG",
+  title: "Masonry Services Calgary – Every Service We Offer – DMG",
   description:
     "All DMG Masonry services in Calgary: masonry and chimney repair, stone veneer, patios, fireplaces, fire pits and outdoor kitchens. Request a quote.",
   path: "/services/",
